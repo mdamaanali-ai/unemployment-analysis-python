@@ -206,3 +206,13 @@ The Streamlit dashboard provides an interactive interface for exploring unemploy
 **Unemployment Analysis with Python**
 
 Built using Python, Pandas, NumPy, Matplotlib, and Streamlit.
+
+## 📥 Dataset
+
+<a href="./Unemployment%20in%20India.csv" download>
+  <img src="https://img.shields.io/badge/Download-Unemployment%20Dataset-blue?style=for-the-badge&logo=github" alt="Download Dataset">
+</a>
+
+## 🚀 Live Demo
+
+[![Open Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://unemployment-analysis-python-ae53mjssqwswr7zap9rpbq.streamlit.app/)
